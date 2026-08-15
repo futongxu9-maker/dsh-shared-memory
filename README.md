@@ -19,21 +19,24 @@
 
 ## 安装 / Install
 
-1. 把 `shared-memory.mjs` 复制到 `~/.dsh/profiles/web/plugins/`
-2. 把 `node_modules/@local/dsh-memory-ui` 复制到 `~/.dsh/profiles/web/node_modules/@local/`
-3. 在 `~/.dsh/profiles/web/cordis.patch.yml` 追加：
+### 方式一：dsh 插件命令（推荐）
+
+```bash
+dsh plugin --profile web add github:futongxu9-maker/dsh-shared-memory
+```
+
+### 方式二：手动
+
+1. 把 `dsh-shared-memory` 目录复制到 `~/.dsh/profiles/web/node_modules/dsh-shared-memory/`
+2. 在 `~/.dsh/profiles/web/cordis.patch.yml` 追加：
 
 ```yaml
 - insert:
     - id: shared-memory
-      name: ./plugins/shared-memory.mjs?v=1
-
-- insert:
-    - id: memory-ui
-      name: '@local/dsh-memory-ui'
+      name: 'dsh-shared-memory'
 ```
 
-4. 刷新页面（或重启服务）
+3. 刷新页面（或重启服务）
 
 ## 使用 / Usage
 
