@@ -1,7 +1,7 @@
 {
   "name": "dsh-shared-memory",
-  "version": "1.0.0",
-  "description": "跨对话记忆系统：Hermes 式共享记忆（MEMORY.md + USER.md 注入每个会话系统提示词），memory 工具 + 可视化记忆面板",
+  "version": "2.0.0",
+  "description": "跨对话记忆系统 v2：分层记忆（MEMORY.md + USER.md 常驻注入 + topics/ 主题库按需加载），memory 工具（target 支持 topic） + 可视化记忆面板（笔记/画像/主题库）",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
